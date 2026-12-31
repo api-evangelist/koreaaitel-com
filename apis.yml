@@ -1,0 +1,31 @@
+aid: koreaaitel-com
+name: Korea AI Telecom
+description: 'Korea AI Telecom is a company surfaced via the API Evangelist harvest backlog (source: new-submission)
+  and added to the network as a stub for full-pipeline profiling.'
+url: https://artifacts.apis.io/koreaaitel-com/apis.yml
+x-type: company
+x-source: harvest:new-submission
+x-tier: stub
+x-tier-reason: harvest
+specificationVersion: '0.20'
+created: '2026-12-30'
+modified: '2026-12-30'
+tags:
+- Company
+apis: []
+maintainers:
+- FN: Kin Lane
+  email: kin@apievangelist.com
+- FN: APIs.json
+  email: info@apis.io
+common:
+- type: Website
+  url: https://koreaaitel.com/en
+- type: Documentation
+  url: https://docs.koreaaitel.com/api-reference
+x-submission-notes: 'Korea AI Telecom gives AI agents Korean phone numbers for calls and texts via API
+  and MCP. Operated by TeamLearners Inc. (South Korea), formerly ClawOps. Docs: https://docs.koreaaitel.com/
+  . MCP server: https://api.koreaaitel.com/mcp (remote, Streamable HTTP, OAuth 2.1). MCP docs: https://koreaaitel.com/docs/mcp
+  . Registry: com.koreaaitel/kat. GitHub: https://github.com/koreaaitel/mcp || Formerly ClawOps; use only
+  the new name with formerly ClawOps once.'
+x-submission-probe: root 200, docs/OpenAPI 200, checked 2026-12-30
